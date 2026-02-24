@@ -1,0 +1,5 @@
+{
+  "name": "VocabQuest: AI Adventure",
+  "description": "An interactive, gamified vocabulary learning app for kids powered by Gemini. Features dynamic lesson generation, AI storytelling, text-to-speech pronunciation, and a global leaderboard.",
+  "requestFramePermissions": []
+}
